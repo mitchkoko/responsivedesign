@@ -1,5 +1,8 @@
 # Responsive Design in Flutter
 
+> [!NOTE]
+> This is a finished tutorial project, archived and no longer maintained. You're free to use the code.
+
 > Adaptive layout that responds to mobile, tablet, and desktop screen sizes — built with pure Flutter, no packages required.
 
 ![Screenshot](https://user-images.githubusercontent.com/29016489/144535400-c7e4ce1f-ad79-4048-8d58-fbfa0cdc46ff.JPG)
